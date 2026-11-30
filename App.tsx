@@ -46,7 +46,7 @@ const App: React.FC = () => {
         <JuleprogramSection />
         <JobSection />
         <Marquee christmas={isChristmas} text={isChristmas
-          ? "JULESHOW • MOONDANCE • ALLSONGBINGO • FØRSTEJULEDAGSKVISS • STENGT 24. – ME ÒG HAR FAMILIE •"
+          ? "JULESHOW • MOONDANCE • ALLSANGBINGO • FØRSTEJULEDAGSKVISS • STENGT 24. – ME ÒG HAR FAMILIE •"
           : "109 ELDSJELER • LOKAL DUGNAD • STØYPERIET • 20+ ETTER KL. 19:00 • GODT SELSKAP • MUSIKK •"} />
         <DugnadSection />
         <PubInfoList />

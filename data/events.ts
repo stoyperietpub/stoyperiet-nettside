@@ -2,6 +2,10 @@
 // som lagar strukturerte data (schema.org) og llms.txt for søkjemotorar og KI.
 // Endrar du programmet, gjer det her.
 
+// Påmelding for deg som vil vere med på kviss, men ikkje har eit lag (bordet for nye quizvener).
+export const KVISS_LINK = 'https://event.checkin.no/235911';
+export const NYE_QUIZVENER_LINK = 'https://event.checkin.no/235959';
+
 export type UnifiedEventType = 'program' | 'micro';
 
 export interface EventItem {
@@ -376,16 +380,18 @@ export const INITIAL_PROGRAM_EVENTS: EventItem[] = [
   },
   {
     id: 'allsongbingo-2026',
-    startDate: '2026-12-19T19:00:00',
-    endDate: '2026-12-19T23:00:00',
-    dateDisplay: "19. DESEMBER",
-    time: "19:00",
+    startDate: '2026-12-18T20:00:00',
+    endDate: '2026-12-18T22:30:00',
+    dateDisplay: "18. DESEMBER",
+    time: "20:00",
     doorsOpen: "12:00",
-    title: "ALLSONGBINGO M/ÅGE STOKKEN",
-    description: "Allsongbingo med Åge Stokken laurdag 19. desember! Meir info og påmelding kjem.",
-    status: "Uavklart",
-    buttonLabel: "Meir info & påmelding kjem",
-    category: "Song & Sosialt"
+    title: "ÅGES ALLSANGBINGO",
+    description: "Kva får du når du blandar allsang, bingo og god stemning? Her er det ikkje tala som blir ropte opp, men låtane du kjenner og elskar. Syng med, kryss av på brettet og kjemp om premiar. Du treng verken vere songfugl eller bingoekspert.",
+    status: "Billett",
+    registrationLink: "https://event.checkin.no/235961/aages-allsangbingo",
+    buttonLabel: "Meld deg på (Checkin)",
+    category: "Song & Sosialt",
+    price: "Påmelding"
   },
   {
     id: 'foerstejuledagskviss-2026',
@@ -532,8 +538,8 @@ export const MICRO_EVENT_RULES: MicroEventRule[] = [
       if (year === 2026 && month === 9) return 23;
       // In November 2026, Friday 27th is the Torill Aurora Band concert, so mingling is moved to Saturday 28th
       if (year === 2026 && month === 10) return 28;
-      // In December 2026, Friday 25th is dedicated to Førstejuledagskviss, so mingling is moved to Friday 18th
-      if (year === 2026 && month === 11) return 18;
+      // In December 2026, Friday 25th is Førstejuledagskviss and Friday 18th is Åges Allsangbingo, so mingling is moved to Saturday 19th
+      if (year === 2026 && month === 11) return 19;
       return getLastDayOfWeek(year, month, 5);
     }
   },
@@ -545,7 +551,7 @@ export const MICRO_EVENT_RULES: MicroEventRule[] = [
     time: '19:00–21:30',
     doorsOpen: '12:00',
     price: 'Påmelding',
-    registrationLink: 'https://event.checkin.no/233631/quiz-pa-stoyperiet-onsdag-25-november',
+    registrationLink: KVISS_LINK,
     registrationNote: 'Påmeldinga opnar den 1. i kvar månad kl. 18:00.',
     description: 'Saml laget ditt til den faste månadsquizen på Støyperiet! Quizen er no blitt til liga – bli med og kjemp om poeng, topplassering, heider og ære.',
     badgeColor: '#C46E52',

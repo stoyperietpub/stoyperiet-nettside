@@ -1,5 +1,6 @@
 import React from 'react';
 import Stamp from './Stamp';
+import { KVISS_LINK, NYE_QUIZVENER_LINK } from '../data/events';
 import { ArrowRight, Calendar, Clock, Trophy, Users, Award } from 'lucide-react';
 
 interface QuizTeamStanding {
@@ -60,7 +61,7 @@ const QUIZ_STANDINGS: QuizTeamStanding[] = [
 ];
 
 const QuizSection: React.FC = () => {
-  const checkinLink = "https://event.checkin.no/233631/quiz-pa-stoyperiet-onsdag-25-november";
+  const checkinLink = KVISS_LINK;
 
   return (
     <section id="quiz" className="bg-[#1A1A1A] text-[#C9BBAF] py-28 md:py-44 px-6 relative overflow-hidden section-divider scroll-mt-24" data-is-dark="true">
@@ -164,6 +165,21 @@ const QuizSection: React.FC = () => {
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </a>
               </div>
+
+              <a
+                href={NYE_QUIZVENER_LINK}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group block border-t border-[#2D2D2D]/20 pt-4 hover:text-[#C46E52] transition-colors"
+              >
+                <span className="flex items-center justify-between gap-3">
+                  <span className="font-mono text-sm sm:text-base uppercase font-bold">Ingen lag? Ingen problem!</span>
+                  <ArrowRight className="w-4 h-4 shrink-0 text-[#C46E52] group-hover:translate-x-1 transition-transform" />
+                </span>
+                <span className="block text-sm opacity-85 leading-snug mt-1">
+                  På kvar kviss har me eit eige bord der du blir sett saman med andre hyggjelege quizdeltakarar. Meld deg på seinast ei veke før.
+                </span>
+              </a>
             </div>
           </div>
 
