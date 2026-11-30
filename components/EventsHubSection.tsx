@@ -32,6 +32,8 @@ import { useSeason } from '../seasonConfig';
 import {
   INITIAL_PROGRAM_EVENTS,
   MICRO_EVENT_RULES,
+  KVISS_LINK,
+  NYE_QUIZVENER_LINK,
 } from '../data/events';
 import type { EventItem, MicroEventRule, UnifiedCalendarEvent, UnifiedEventType } from '../data/events';
 
@@ -192,6 +194,8 @@ const EventsHubSection: React.FC = () => {
                 ? 'https://event.checkin.no/231733/quiz-pa-stoyperiet-onsdag-28-oktober'
                 : year === 2026 && month === 10
                 ? 'https://event.checkin.no/233631/quiz-pa-stoyperiet-onsdag-25-november'
+                : year === 2026 && month === 11
+                ? KVISS_LINK
                 : undefined)
             : rule.registrationLink,
           registrationNote: rule.registrationNote,
@@ -648,6 +652,17 @@ const EventsHubSection: React.FC = () => {
                 </span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </a>
+              {activeEvent.id === 'kviss' && (
+                <a
+                  href={NYE_QUIZVENER_LINK}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group mt-2 flex items-center justify-between gap-3 w-full border border-white/25 hover:border-[#E3A08B] text-white/90 hover:text-white font-mono text-xs sm:text-sm p-3 transition-colors"
+                >
+                  <span><strong className="uppercase text-[#E3A08B]">Ingen lag? Ingen problem!</strong> Bli sett saman med andre quizdeltakarar. Meld deg på seinast ei veke før.</span>
+                  <ArrowRight className="w-4 h-4 shrink-0 group-hover:translate-x-1 transition-transform" />
+                </a>
+              )}
             </div>
           )}
 
