@@ -271,6 +271,8 @@ const INITIAL_EVENTS: EventItem[] = [
     title: "FØRSTEJULEDAGSKVISS",
     description: "Tradisjonsrik og stemningsfull førstejuledagskviss på Støyperiet 1. juledag! Ta med vener, familie og heimkomne sambygdingar for ein kjekk og sosial kveld.",
     status: "Gratis",
+    registrationLink: "https://event.checkin.no/236042",
+    buttonLabel: "Meld på laget (Checkin)",
     category: "Konkurranse & Quiz"
   }
 ];
