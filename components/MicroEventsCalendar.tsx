@@ -26,6 +26,7 @@ import {
 } from 'lucide-react';
 import { useSeason } from '../seasonConfig';
 import SantaHat from './SantaHat';
+import { getSpecialPubHours } from '../data/specialHours';
 
 export interface MicroEventRule {
   id: string;
@@ -480,7 +481,9 @@ const MicroEventsCalendar: React.FC = () => {
   };
 
   // Helper to determine pub opening hours for any day of the week
-  const getPubHoursForDay = (dayOfWeek: number) => {
+  const getPubHoursForDay = (dayOfWeek: number, date?: Date) => {
+    const special = date && getSpecialPubHours(date);
+    if (special) return special;
     switch (dayOfWeek) {
       case 3: // Onsdag
         return { isOpen: true, hours: '12:00—22:00', label: 'Onsdagsopning' };
@@ -500,7 +503,7 @@ const MicroEventsCalendar: React.FC = () => {
     if (selectedDay === null) return null;
     const date = new Date(year, month, selectedDay);
     const dayOfWeek = date.getDay();
-    const pubStatus = getPubHoursForDay(dayOfWeek);
+    const pubStatus = getPubHoursForDay(dayOfWeek, date);
     return {
       day: selectedDay,
       date,
@@ -535,7 +538,7 @@ const MicroEventsCalendar: React.FC = () => {
       const dayEvents = eventsByDay.get(day) || [];
       const isSelected = selectedDay === day || (selectedDay === null && activeEvent?.day === day);
       const dayOfWeek = date.getDay();
-      const pubStatus = getPubHoursForDay(dayOfWeek);
+      const pubStatus = getPubHoursForDay(dayOfWeek, date);
 
       cells.push({
         day,

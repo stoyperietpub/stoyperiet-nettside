@@ -36,6 +36,7 @@ import {
   NYE_QUIZVENER_LINK,
 } from '../data/events';
 import type { EventItem, MicroEventRule, UnifiedCalendarEvent, UnifiedEventType } from '../data/events';
+import { getSpecialPubHours } from '../data/specialHours';
 
 export { INITIAL_PROGRAM_EVENTS, MICRO_EVENT_RULES };
 export type { EventItem, MicroEventRule, UnifiedCalendarEvent, UnifiedEventType };
@@ -265,7 +266,9 @@ const EventsHubSection: React.FC = () => {
   }, [selectedDay, eventsByDay]);
 
   // Pub opening hours helper
-  const getPubHoursForDay = (dayOfWeek: number) => {
+  const getPubHoursForDay = (dayOfWeek: number, date?: Date) => {
+    const special = date && getSpecialPubHours(date);
+    if (special) return special;
     switch (dayOfWeek) {
       case 3: // Onsdag
         return { isOpen: true, hours: '12:00—22:00', label: 'Onsdagsopning' };
@@ -284,7 +287,7 @@ const EventsHubSection: React.FC = () => {
     if (selectedDay === null) return null;
     const date = new Date(year, month, selectedDay);
     const dayOfWeek = date.getDay();
-    const pubStatus = getPubHoursForDay(dayOfWeek);
+    const pubStatus = getPubHoursForDay(dayOfWeek, date);
     const cellMidnight = new Date(year, month, selectedDay).getTime();
     const isPast = cellMidnight < todayMidnight;
     const isToday = cellMidnight === todayMidnight;
@@ -335,7 +338,7 @@ const EventsHubSection: React.FC = () => {
       const events = eventsByDay.get(day) || [];
       const isSelected = selectedDay === day;
       const dayOfWeek = cellDate.getDay();
-      const pubStatus = getPubHoursForDay(dayOfWeek);
+      const pubStatus = getPubHoursForDay(dayOfWeek, cellDate);
 
       cells.push({
         day,
