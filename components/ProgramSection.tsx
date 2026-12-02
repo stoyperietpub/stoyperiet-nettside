@@ -264,10 +264,10 @@ const INITIAL_EVENTS: EventItem[] = [
   },
   {
     id: 'foerstejuledagskviss-2026',
-    startDate: '2026-12-25T20:00:00',
+    startDate: '2026-12-25T18:30:00',
     endDate: '2026-12-25T23:59:59',
     dateDisplay: "25. DESEMBER",
-    time: "20:00",
+    time: "18:30",
     title: "FØRSTEJULEDAGSKVISS",
     description: "Tradisjonsrik og stemningsfull førstejuledagskviss på Støyperiet 1. juledag! Ta med vener, familie og heimkomne sambygdingar for ein kjekk og sosial kveld.",
     status: "Gratis",
