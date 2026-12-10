@@ -120,7 +120,7 @@ const PubInfoList: React.FC = () => {
       desc: "Cider, rusbrus og seltzer.",
       items: [
         { name: "Schous Hard Seltzer", price: "109,-" },
-        { name: "Sommersby Cider", price: "139,-" },
+        { name: "Sommersby Cider", price: "109,-" },
         { name: "Ginger Joe Ingefærøl", price: "109,-" },
         { name: "Breezer Lime", price: "109,-" },
         { name: "Bulmers Red Berries & Lime", price: "159,-" }
@@ -137,7 +137,8 @@ const PubInfoList: React.FC = () => {
         { name: "Brus frå Safteriet (økologisk brus laga med ekte råvarer)", price: "79,-" },
         { name: "7 Up Zero / Solo Super / Pepsi Max / Coca-Cola / Farris", price: "49,-" },
         { name: "Brooklyn Special Effects (33 cl)", price: "59,-" },
-        { name: "Carlsberg Non-Alcoholic (30 cl)", price: "59,-" }
+        { name: "Carlsberg Non-Alcoholic (30 cl)", price: "59,-" },
+        { name: "Erdinger alkoholfri", price: "89,-" }
       ]
     },
     {
