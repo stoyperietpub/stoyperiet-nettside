@@ -146,7 +146,7 @@ const PubInfoList: React.FC = () => {
       title: "KAFFI & TE",
       desc: "Noko varmt (eller kaldt) i koppen.",
       items: [
-        { name: "Svart traktekaffi", price: "35,-" },
+        { name: "Svart traktekaffi (med påfyll)", price: "35,-" },
         { name: "Iskaffi", price: "59,-" },
         { name: "Yogi te", price: "35,-" },
         { name: "Kakao", price: "35,-" }
@@ -174,10 +174,13 @@ const PubInfoList: React.FC = () => {
     {
       num: "11",
       title: "SNACKS",
-      desc: "Noko salt å bite i attåt drikka.",
+      desc: "Noko salt eller søtt å bite i attåt drikka.",
       items: [
         { name: "Chips (Sørlandschips salt)", price: "49,-" },
-        { name: "Nøtter (chilli/peanøtter)", price: "39,-" }
+        { name: "Nøtter (chilli/peanøtter)", price: "39,-" },
+        { name: "Vaffel", price: "29,-" },
+        { name: "Lefse", price: "10,-" },
+        { name: "Lindt-sjokolade (pr. stk)", price: "5,-" }
       ]
     }
   ];
