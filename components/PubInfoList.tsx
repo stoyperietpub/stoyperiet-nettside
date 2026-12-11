@@ -60,10 +60,10 @@ const PubInfoList: React.FC = () => {
       desc: "Øl og sider på tapp.",
       items: [
         { name: "Frydenlund Pilsner", price: "109,- / 149,-" },
-        { name: "Schous Pilsner (0.4L)", price: "119,-" },
+        { name: "Schous Pilsner (0,4 L)", price: "119,-" },
         { name: "Frydenlund Juicy IPA", price: "119,- / 159,-" },
-        { name: "Brooklyn Stonewall IPA", price: "119,- / 159,-" },
-        { name: "Crowmoor Apple Cider (0.4L)", price: "139,-" }
+        { name: "Brooklyn Stonewall Inn IPA", price: "119,- / 159,-" },
+        { name: "Crowmoor Extra Dry Apple Cider (0,4 L)", price: "139,-" }
       ]
     },
     {
@@ -71,39 +71,38 @@ const PubInfoList: React.FC = () => {
       title: "ØL PÅ FLASKE & BOKS",
       desc: "Øl på flaske og boks.",
       items: [
-        { name: "Carlsberg Pilsner", price: "109,-" },
-        { name: "Brooklyn Lager", price: "139,-" },
-        { name: "1664 Blanc", price: "129,-" },
-        { name: "Hansa Pilsner (Boks)", price: "119,-" },
-        { name: "Guinness (Boks)", price: "139,-" },
-        { name: "Schous Pilsner Lite", price: "129,-" }
+        { name: "Carlsberg Pilsner (flaske)", price: "109,-" },
+        { name: "Brooklyn Lager (flaske)", price: "139,-" },
+        { name: "1664 Blanc (flaske)", price: "129,-" },
+        { name: "Guinness (boks)", price: "139,-" },
+        { name: "Hansa (boks)", price: "119,-" },
+        { name: "Schous Pilsner Lite (boks)", price: "129,-" },
+        { name: "Hansa Lite (boks)", price: "129,-" }
       ]
     },
     {
       num: "03",
       title: "VIN & BOBLER",
-      desc: "Raudvin, kvitvin, rosévin og musserande vin. Glas eller flaske.",
+      desc: "Kvitvin, raudvin, rosé og bobler. Glas eller flaske.",
       items: [
-        { name: "Husets Raudvin (GLAS/FL)", price: "119,- / 479,-" },
-        { name: "Barbera d'Asti (FL)", price: "699,-" },
-        { name: "Husets Kvitvin (GLAS/FL)", price: "119,- / 499,-" },
-        { name: "Soalheiro Alvarinho (FL)", price: "699,-" },
-        { name: "Husets Rosé (GLAS/FL)", price: "119,- / 499,-" },
-        { name: "Knewitz rosé trocken 2024 (FL)", price: "699,-" },
-        { name: "Husets Bobler (GLAS/FL)", price: "129,- / 549,-" },
-        { name: "Crémant d'Alsace (FL)", price: "639,-" },
-        { name: "Castellblanc Cava Organic Brut Nature flaske", price: "499,-" },
-        { name: "Marcel pierre brut champagne (FL)", price: "999,-" }
+        { name: "Husets kvitvin: Philipp Kuhn Riesling Trocken Tradition (glas/flaske)", price: "119,- / 499,-" },
+        { name: "Soalheiro Vinho Verde Alvarinho (flaske)", price: "699,-" },
+        { name: "Husets raudvin: Rosso di Toscana Piccini (glas/flaske)", price: "119,- / 479,-" },
+        { name: "Barbera d'Asti Selezione Luca Roagna (flaske)", price: "699,-" },
+        { name: "Husets rosé: Villa Wolf Pinot Noir Rosé (glas/flaske)", price: "119,- / 499,-" },
+        { name: "Weing. Knewitz Rosé Trocken 2024 (flaske)", price: "699,-" },
+        { name: "Husets bobler: Mionetto Treviso Prosecco Brut (glas/flaske)", price: "129,- / 549,-" },
+        { name: "Castellblanc Cava Organic Brut Nature (flaske)", price: "499,-" },
+        { name: "Marcel Pierre Brut Champagne (flaske)", price: "999,-" }
       ]
     },
     {
       num: "04",
       title: "FRÅ HARDANGER",
-      desc: "Lokale og friske smakar direkte frå fagre Hardanger.",
+      desc: "Lokale smakar frå Hardanger.",
       items: [
-        { name: "Fjåg Eplesider (Glas/FL)", price: "109,- / 419,-" },
-        { name: "Kjørbar Harding Alkoholfri Sider (FL)", price: "189,-" },
-        { name: "Eplejuice frå hardanger", price: "79,-" }
+        { name: "1808 Kvestad (flaske)", price: "449,-" },
+        { name: "Eplejuice (20 cl)", price: "79,-" }
       ]
     },
     {
@@ -111,62 +110,77 @@ const PubInfoList: React.FC = () => {
       title: "DRINKAR",
       desc: "Klassiske drinkar.",
       items: [
-        { name: "Gin & Tonic", price: "139,-" },
-        { name: "Aperol Spritz", price: "139,-" }
+        { name: "Gin & Tonic (Bareksten gin, Fever-Tree Mediterranean tonic, appelsinskal)", price: "139,-" },
+        { name: "Aperol Spritz (Aperol, bobler og soda)", price: "139,-" }
       ]
     },
     {
       num: "06",
       title: "SØTT & FRISKT",
-      desc: "Cider, rusbrus og seltzers.",
+      desc: "Cider, rusbrus og seltzer.",
       items: [
-        { name: "Hard Seltzer Fersken/Lime", price: "109,-" },
-        { name: "Sommersby Cider (Pære / Grapefrukt Lite)", price: "109,-" },
+        { name: "Schous Hard Seltzer", price: "109,-" },
+        { name: "Sommersby Cider", price: "109,-" },
+        { name: "Ginger Joe Ingefærøl", price: "109,-" },
         { name: "Breezer Lime", price: "109,-" },
-        { name: "Bulmers Red Berries & Lime 50 CL", price: "159,-" },
-        { name: "Ginger Joe Original", price: "109,-" }
+        { name: "Bulmers Red Berries & Lime", price: "159,-" }
       ]
     },
     {
       num: "07",
       title: "ALKOHOLFRITT",
-      desc: "Gode alternativ utan alkohol. Brus, kaffi og alkoholfritt øl.",
+      desc: "Brus, vatn og alkoholfritt øl.",
       items: [
         { name: "Sparkling Grapefruit", price: "49,-" },
-        { name: "Munkholm radler bringebær & sitron", price: "69,-" },
-        { name: "Solo / Farris / 7up / Pepsi Max / Coca Cola", price: "49,-" },
-        { name: "Brus frå Safteriet (Kirsebær / Hylleblomst & Sitron)", price: "79,-" },
-        { name: "Ginger Joe Alkoholfri Ingefærøl", price: "79,-" },
-        { name: "Löfbergs Lila Iskaffe (Salted Caramel / Espresso + Milk)", price: "59,-" },
-        { name: "Carlsberg Non-Alc", price: "59,-" },
-        { name: "Svart Traktekaffi", price: "39,-" }
+        { name: "Munkholm Radler", price: "69,-" },
+        { name: "Ginger Joe u/alkohol", price: "79,-" },
+        { name: "Brus frå Safteriet (økologisk brus laga med ekte råvarer)", price: "79,-" },
+        { name: "7 Up Zero / Solo Super / Pepsi Max / Coca-Cola / Farris", price: "49,-" },
+        { name: "Brooklyn Special Effects (33 cl)", price: "59,-" },
+        { name: "Carlsberg Non-Alcoholic (30 cl)", price: "59,-" },
+        { name: "Erdinger alkoholfri", price: "89,-" }
       ]
     },
     {
       num: "08",
-      title: "BRENNEVIN & LIKØR",
-      desc: "Brennevin og likør.",
+      title: "KAFFI & TE",
+      desc: "Noko varmt (eller kaldt) i koppen.",
       items: [
-        { name: "Konjakk / Whisky / Akevitt", price: "119,-" },
-        { name: "Gammel Reserve Akevitt 4 CL", price: "119,-" },
-        { name: "Baileys", price: "99,-" }
+        { name: "Svart traktekaffi (med påfyll)", price: "35,-" },
+        { name: "Iskaffi", price: "59,-" },
+        { name: "Yogi te", price: "35,-" },
+        { name: "Kakao", price: "35,-" }
       ]
     },
     {
       num: "09",
-      title: "PORTVIN",
-      desc: "Klassisk og fyldig portvin.",
+      title: "BRENNEVIN & LIKØR",
+      desc: "Brennevin og likør.",
       items: [
-        { name: "Fiin gammel portvin 8 cl", price: "109,-" }
+        { name: "Konjakk (Hennessy VS)", price: "119,-" },
+        { name: "Whisky (The Famous Grouse)", price: "119,-" },
+        { name: "Akevitt (Gammel Reserve)", price: "119,-" },
+        { name: "Baileys", price: "99,-" }
       ]
     },
     {
       num: "10",
-      title: "SNACKS",
-      desc: "Noko salt å bite i attåt drikka.",
+      title: "PORTVIN",
+      desc: "Klassisk og fyldig portvin.",
       items: [
-        { name: "Chips (Sørlandschips)", price: "49,-" },
-        { name: "Nøtter", price: "39,-" }
+        { name: "Fiin Gammel Portvin (8 cl)", price: "109,-" }
+      ]
+    },
+    {
+      num: "11",
+      title: "SNACKS",
+      desc: "Noko salt eller søtt å bite i attåt drikka.",
+      items: [
+        { name: "Chips (Sørlandschips salt)", price: "49,-" },
+        { name: "Nøtter (chilli/peanøtter)", price: "39,-" },
+        { name: "Vaffel", price: "29,-" },
+        { name: "Lefse", price: "10,-" },
+        { name: "Lindt-sjokolade (pr. stk)", price: "5,-" }
       ]
     }
   ];
