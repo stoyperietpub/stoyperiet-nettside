@@ -7,7 +7,6 @@ import DugnadSection from './components/DugnadSection';
 import PubInfoList from './components/PubInfoList';
 import EventsHubSection from './components/EventsHubSection';
 import QuizSection from './components/QuizSection';
-import JobSection from './components/JobSection';
 import Footer from './components/Footer';
 import ChristmasOverlay from './components/ChristmasOverlay';
 import JuleprogramSection from './components/JuleprogramSection';
@@ -44,7 +43,6 @@ const App: React.FC = () => {
       <main>
         <Hero />
         <JuleprogramSection />
-        <JobSection />
         <Marquee christmas={isChristmas} text={isChristmas
           ? "JULESHOW • MOONDANCE • ALLSANGBINGO • FØRSTEJULEDAGSKVISS • STENGT 24. – ME ÒG HAR FAMILIE •"
           : "109 ELDSJELER • LOKAL DUGNAD • STØYPERIET • 20+ ETTER KL. 19:00 • GODT SELSKAP • MUSIKK •"} />
