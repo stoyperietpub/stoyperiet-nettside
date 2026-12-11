@@ -17,7 +17,6 @@ const Header: React.FC = () => {
 
   const menuItems = [
     { name: 'HEIM', id: 'heim' },
-    { name: 'LEDIG STILLING (20 %)', id: 'stilling', badge: 'NY' },
     { name: 'DUGNADEN', id: 'dugnad' },
     { name: 'DRIKKE', id: 'meny' },
     { name: 'PROGRAM & KALENDER', id: 'program' },
@@ -100,14 +99,6 @@ const Header: React.FC = () => {
               </a>
             ))}
           </div>
-          <button 
-            onClick={() => scrollTo('stilling')}
-            className="hidden lg:flex items-center gap-2 bg-[#1A1A1A] hover:bg-[#C46E52] text-white px-4 py-3.5 font-mono text-xs md:text-sm transition-all active:scale-95 shadow-lg pointer-events-auto uppercase tracking-wider border border-white/10 cursor-pointer"
-            title="Støyperiet søkjer dagleg leiar (20 %)"
-          >
-            <span className="w-2 h-2 rounded-full bg-[#C46E52] animate-pulse"></span>
-            <span>LEDIG STILLING</span>
-          </button>
           <button 
             onClick={() => scrollTo('kontakt')}
             className="bg-[#C46E52] text-white px-6 py-3.5 font-mono text-sm md:text-base transition-all hover:bg-[#1A1A1A] active:scale-95 shadow-lg pointer-events-auto uppercase tracking-tighter cursor-pointer"

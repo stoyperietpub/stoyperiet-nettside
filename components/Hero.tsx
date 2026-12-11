@@ -56,25 +56,6 @@ const Hero: React.FC = () => {
           </h1>
         </div>
 
-        {/* Stillingsutlysing – diskret lenkje */}
-        <div className="mb-10">
-          <a
-            href="#stilling"
-            onClick={(e) => {
-              e.preventDefault();
-              document.getElementById('stilling')?.scrollIntoView({ behavior: 'smooth' });
-            }}
-            className="group inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 border border-[#1A1A1A]/25 hover:border-[#1A1A1A] bg-[#F4EBD9]/40 hover:bg-[#F4EBD9]/70 px-4 py-2 font-mono text-[11px] sm:text-xs text-[#1A1A1A] uppercase tracking-wider transition-colors cursor-pointer"
-            title="Gå til stillingsutlysing for dagleg leiar"
-          >
-            <span className="w-1.5 h-1.5 rounded-full bg-[#C46E52] shrink-0"></span>
-            <span className="font-bold">Me søkjer dagleg leiar (20 %)</span>
-            <span className="hidden sm:inline text-[#1A1A1A]/50">·</span>
-            <span className="text-[#1A1A1A]/70">Frist 25. nov</span>
-            <span className="text-[#C46E52] font-bold group-hover:translate-x-0.5 transition-transform">Les meir →</span>
-          </a>
-        </div>
-
         {/* Sentrert Action Button */}
         <div className="relative">
           <a 
