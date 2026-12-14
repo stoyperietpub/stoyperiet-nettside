@@ -57,13 +57,17 @@ const PubInfoList: React.FC = () => {
     {
       num: "01",
       title: "PÅ TAPP",
-      desc: "Øl og sider på tapp.",
+      desc: "Øl og sider på tapp. Utvalet skiftar. Der det står to prisar: 0,4 L / 0,6 L.",
       items: [
         { name: "Frydenlund Pilsner", price: "109,- / 149,-" },
         { name: "Schous Pilsner (0,4 L)", price: "119,-" },
         { name: "Frydenlund Juicy IPA", price: "119,- / 159,-" },
         { name: "Brooklyn Stonewall Inn IPA", price: "119,- / 159,-" },
-        { name: "Crowmoor Extra Dry Apple Cider (0,4 L)", price: "139,-" }
+        { name: "Crowmoor Extra Dry Apple Cider (0,4 L)", price: "139,-" },
+        { name: "Šumava – mørk tsjekkisk lager, Haandbryggeriet (5 %)", price: "129,- / 169,-" },
+        { name: "Oregonian – American Pale Ale, Voss Fellesbryggeri (6 %)", price: "129,- / 169,-" },
+        { name: "Humlepung – hardangersider, Aga Sideri (7 %, 0,15 L)", price: "89,-" },
+        { name: "Rustene – amber ale, eige brygg (5,5 %)", price: "109,- / 149,-" }
       ]
     },
     {
@@ -74,7 +78,7 @@ const PubInfoList: React.FC = () => {
         { name: "Carlsberg Pilsner (flaske)", price: "109,-" },
         { name: "Brooklyn Lager (flaske)", price: "139,-" },
         { name: "1664 Blanc (flaske)", price: "129,-" },
-        { name: "Guinness (boks)", price: "139,-" },
+        { name: "Guinness (boks)", price: "149,-" },
         { name: "Hansa (boks)", price: "119,-" },
         { name: "Schous Pilsner Lite (boks)", price: "129,-" },
         { name: "Hansa Lite (boks)", price: "129,-" }
@@ -86,7 +90,7 @@ const PubInfoList: React.FC = () => {
       desc: "Kvitvin, raudvin, rosé og bobler. Glas eller flaske.",
       items: [
         { name: "Husets kvitvin: Philipp Kuhn Riesling Trocken Tradition (glas/flaske)", price: "119,- / 499,-" },
-        { name: "Soalheiro Vinho Verde Alvarinho (flaske)", price: "699,-" },
+        { name: "Soalheiro Vinho Verde Alvarinho (flaske)", price: "599,-" },
         { name: "Husets raudvin: Rosso di Toscana Piccini (glas/flaske)", price: "119,- / 479,-" },
         { name: "Barbera d'Asti Selezione Luca Roagna (flaske)", price: "699,-" },
         { name: "Husets rosé: Villa Wolf Pinot Noir Rosé (glas/flaske)", price: "119,- / 499,-" },
@@ -101,7 +105,7 @@ const PubInfoList: React.FC = () => {
       title: "FRÅ HARDANGER",
       desc: "Lokale smakar frå Hardanger.",
       items: [
-        { name: "1808 Kvestad (flaske)", price: "449,-" },
+        { name: "1808 Kvestad (flaske, 8 %)", price: "449,-" },
         { name: "Eplejuice (20 cl)", price: "79,-" }
       ]
     },
@@ -119,7 +123,7 @@ const PubInfoList: React.FC = () => {
       title: "SØTT & FRISKT",
       desc: "Cider, rusbrus og seltzer.",
       items: [
-        { name: "Schous Hard Seltzer", price: "109,-" },
+        { name: "Schous Hard Seltzer", price: "119,-" },
         { name: "Sommersby Cider", price: "109,-" },
         { name: "Ginger Joe Ingefærøl", price: "109,-" },
         { name: "Breezer Lime", price: "109,-" },
@@ -136,7 +140,7 @@ const PubInfoList: React.FC = () => {
         { name: "Ginger Joe u/alkohol", price: "79,-" },
         { name: "Brus frå Safteriet (økologisk brus laga med ekte råvarer)", price: "79,-" },
         { name: "7 Up Zero / Solo Super / Pepsi Max / Coca-Cola / Farris", price: "49,-" },
-        { name: "Brooklyn Special Effects (33 cl)", price: "59,-" },
+        { name: "Brooklyn Special Effects (33 cl)", price: "69,-" },
         { name: "Carlsberg Non-Alcoholic (30 cl)", price: "59,-" },
         { name: "Erdinger alkoholfri", price: "89,-" }
       ]
