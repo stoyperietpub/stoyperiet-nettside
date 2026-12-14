@@ -66,7 +66,8 @@ const PubInfoList: React.FC = () => {
         { name: "Crowmoor Extra Dry Apple Cider (0,4 L)", price: "139,-" },
         { name: "Šumava – mørk tsjekkisk lager, Haandbryggeriet (5 %)", price: "129,- / 169,-" },
         { name: "Oregonian – American Pale Ale, Voss Fellesbryggeri (6 %)", price: "129,- / 169,-" },
-        { name: "Humlepung – hardangersider, Aga Sideri (7 %, 0,15 L)", price: "89,-" }
+        { name: "Humlepung – hardangersider, Aga Sideri (7 %, 0,15 L)", price: "89,-" },
+        { name: "Rustene – amber ale, eige brygg (5,5 %)", price: "109,- / 149,-" }
       ]
     },
     {
