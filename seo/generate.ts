@@ -393,7 +393,9 @@ export function buildStaticHtml(now: Date): string {
     })
     .join('\n          ');
   return `
-      <div id="seo-fallback" style="max-width:46rem;margin:0 auto;padding:3rem 1.5rem;font-family:monospace;color:#1A1A1A;">
+      <noscript><style>#seo-fallback{position:static!important;width:auto!important;height:auto!important;overflow:visible!important;clip:auto!important;white-space:normal!important;max-width:46rem;margin:0 auto;padding:3rem 1.5rem;font-family:monospace;color:#1A1A1A}</style></noscript>
+      <!-- Lesbar for søkjemotorar og KI, men usynleg til React tek over (elles blinkar råteksten ved lasting) -->
+      <div id="seo-fallback" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;">
         <h1>Støyperiet – folkepub på Husnes</h1>
         <p>${esc(DESCRIPTION)}</p>
         <h2>Opningstider</h2>
