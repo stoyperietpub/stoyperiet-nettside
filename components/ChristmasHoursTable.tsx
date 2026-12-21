@@ -8,7 +8,9 @@ export interface ChristmasScheduleRow {
 
 export const CHRISTMAS_SCHEDULE: ChristmasScheduleRow[] = [
   { date: '23. desember', hours: 'Stengd', isOpen: false },
-  { date: '25., 26. og 27. desember', hours: '16:00–00:00', isOpen: true },
+  { date: '25. desember', hours: '16:00–00:00', isOpen: true },
+  { date: '26. desember', hours: '16:00–21:00', isOpen: true },
+  { date: '27. desember', hours: '16:00–00:00', isOpen: true },
   { date: '28. og 29. desember', hours: 'Stengd', isOpen: false },
   { date: '30. desember', hours: '12:00–00:00', isOpen: true },
   { date: '31. desember', hours: 'Stengd', isOpen: false },

@@ -3,7 +3,7 @@
 export const SPECIAL_HOURS: Record<string, { opens: string; closes: string } | null> = {
   '2026-12-23': null,
   '2026-12-25': { opens: '16:00', closes: '00:00' },
-  '2026-12-26': { opens: '16:00', closes: '00:00' },
+  '2026-12-26': { opens: '16:00', closes: '21:00' },
   '2026-12-27': { opens: '16:00', closes: '00:00' },
   '2026-12-28': null,
   '2026-12-29': null,
