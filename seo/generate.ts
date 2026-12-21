@@ -43,7 +43,7 @@ const WEEKLY_HOURS = [
 const SPECIAL_HOURS: { date: string; opens?: string; closes?: string }[] = [
   { date: '2026-12-23' },
   { date: '2026-12-25', opens: '16:00', closes: '00:00' },
-  { date: '2026-12-26', opens: '16:00', closes: '00:00' },
+  { date: '2026-12-26', opens: '16:00', closes: '21:00' },
   { date: '2026-12-27', opens: '16:00', closes: '00:00' },
   { date: '2026-12-28' },
   { date: '2026-12-29' },
