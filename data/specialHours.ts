@@ -25,3 +25,10 @@ export const getSpecialPubHours = (date: Date) => {
     ? { isOpen: true, hours: `${h.opens}—${h.closes}`, label: 'Opningstid i jula' }
     : { isOpen: false, hours: 'Stengt', label: 'Stengt i jula' };
 };
+
+/** Når dørene opnar ein gitt dato: opningstida i jula om ho gjeld, elles fallback. */
+export const getDoorsOpen = (date: Date, fallback = '12:00') => {
+  const key = `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
+  const h = SPECIAL_HOURS[key];
+  return h ? h.opens : fallback;
+};

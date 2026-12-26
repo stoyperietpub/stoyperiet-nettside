@@ -406,6 +406,18 @@ export const INITIAL_PROGRAM_EVENTS: EventItem[] = [
     registrationLink: "https://event.checkin.no/236042",
     buttonLabel: "Meld på laget (Checkin)",
     category: "Konkurranse & Quiz"
+  },
+  {
+    id: 'tredjejuledag-2026',
+    startDate: '2026-12-27T16:00:00',
+    endDate: '2026-12-27T23:59:59',
+    dateDisplay: "27. DESEMBER",
+    time: "16:00–00:00",
+    doorsOpen: "16:00",
+    title: "3. JULEDAG",
+    description: "Me har ope frå kl. 16:00 til 00:00 på 3. juledag. Kom innom for noko godt i glaset og ein pause frå julematrestane.",
+    status: "Gratis",
+    category: "Jul"
   }
 ];
 
@@ -569,6 +581,10 @@ export const MICRO_EVENT_RULES: MicroEventRule[] = [
     price: 'Gratis',
     description: 'Me har eit godt utval av brettspel for alle aldrar og smakar. Ta gjerne med eigne spel også. Finn eit ledig bord og bli med i spelet!',
     badgeColor: '#C46E52',
-    calculateDate: (year, month) => getLastDayOfWeek(year, month, 0)
+    calculateDate: (year, month) => {
+      // In December 2026, Sunday 27th is 3. juledag, so no Brettspelkveld that month
+      if (year === 2026 && month === 11) return null;
+      return getLastDayOfWeek(year, month, 0);
+    }
   }
 ];

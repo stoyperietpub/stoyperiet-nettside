@@ -36,7 +36,7 @@ import {
   NYE_QUIZVENER_LINK,
 } from '../data/events';
 import type { EventItem, MicroEventRule, UnifiedCalendarEvent, UnifiedEventType } from '../data/events';
-import { getSpecialPubHours } from '../data/specialHours';
+import { getSpecialPubHours, getDoorsOpen } from '../data/specialHours';
 
 export { INITIAL_PROGRAM_EVENTS, MICRO_EVENT_RULES };
 export type { EventItem, MicroEventRule, UnifiedCalendarEvent, UnifiedEventType };
@@ -152,7 +152,7 @@ const EventsHubSection: React.FC = () => {
               category: prog.category || 'Kulturprogram',
               eventType: 'program',
               time: prog.time,
-              doorsOpen: prog.doorsOpen || '12:00',
+              doorsOpen: getDoorsOpen(new Date(year, month, d), prog.doorsOpen || '12:00'),
               status: prog.status,
               price: prog.price,
               image: prog.image,
@@ -187,7 +187,7 @@ const EventsHubSection: React.FC = () => {
           category: rule.category === 'sosialt' ? 'Sosialt samver' : rule.category === 'konkurranse' ? 'Konkurranse' : 'Nettverk',
           eventType: 'micro',
           time: rule.time,
-          doorsOpen: rule.doorsOpen || '12:00',
+          doorsOpen: getDoorsOpen(new Date(year, month, day), rule.doorsOpen || '12:00'),
           price: rule.price,
           status: rule.price === 'Påmelding' ? 'Billett' : 'Gratis',
           registrationLink: rule.id === 'kviss'
