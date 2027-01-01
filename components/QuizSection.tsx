@@ -166,6 +166,7 @@ const QuizSection: React.FC = () => {
                 </a>
               </div>
 
+              {NYE_QUIZVENER_LINK && (
               <a
                 href={NYE_QUIZVENER_LINK}
                 target="_blank"
@@ -180,6 +181,7 @@ const QuizSection: React.FC = () => {
                   På kvar kviss har me eit eige bord der du blir sett saman med andre hyggjelege quizdeltakarar. Meld deg på seinast ei veke før.
                 </span>
               </a>
+              )}
             </div>
           </div>
 

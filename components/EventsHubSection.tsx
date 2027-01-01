@@ -196,6 +196,8 @@ const EventsHubSection: React.FC = () => {
                 : year === 2026 && month === 10
                 ? 'https://event.checkin.no/233631/quiz-pa-stoyperiet-onsdag-25-november'
                 : year === 2026 && month === 11
+                ? 'https://event.checkin.no/235911'
+                : year === 2027 && month === 0
                 ? KVISS_LINK
                 : undefined)
             : rule.registrationLink,
@@ -655,7 +657,7 @@ const EventsHubSection: React.FC = () => {
                 </span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </a>
-              {activeEvent.id === 'kviss' && (
+              {activeEvent.id === 'kviss' && NYE_QUIZVENER_LINK && (
                 <a
                   href={NYE_QUIZVENER_LINK}
                   target="_blank"

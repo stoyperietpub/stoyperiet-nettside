@@ -2,9 +2,11 @@
 // som lagar strukturerte data (schema.org) og llms.txt for søkjemotorar og KI.
 // Endrar du programmet, gjer det her.
 
+// Påmelding til neste månadskviss (no: onsdag 27. januar 2027).
+export const KVISS_LINK = 'https://event.checkin.no/237687';
 // Påmelding for deg som vil vere med på kviss, men ikkje har eit lag (bordet for nye quizvener).
-export const KVISS_LINK = 'https://event.checkin.no/235911';
-export const NYE_QUIZVENER_LINK = 'https://event.checkin.no/235959';
+// Set til null når det ikkje finst ei lenkje for neste kviss, då blir knappen gøymd.
+export const NYE_QUIZVENER_LINK: string | null = null;
 
 export type UnifiedEventType = 'program' | 'micro';
 
