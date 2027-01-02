@@ -157,6 +157,7 @@ const Footer: React.FC = () => {
           <div className="flex flex-col md:flex-row gap-4 md:gap-8 text-center md:text-left">
             <span>© 2026 STØYPERIET PUB // HUSNES_NORWAY</span>
             <span>DESIGN & MERKEVARE: <a href="https://catalinajimenez.no/" target="_blank" rel="noopener noreferrer" className="hover:text-[#C46E52] transition-colors underline underline-offset-4 decoration-dotted">CATALINA JIMENEZ</a></span>
+            {isChristmas && (
             <button
               onClick={() => togglePreview()}
               className={`transition-all text-center md:text-left cursor-pointer font-bold ${
@@ -168,6 +169,7 @@ const Footer: React.FC = () => {
             >
               {isChristmas ? (isPreview ? "🌲 Julepynt er PÅ (klikk for å avslutte test)" : "🌲 Julestemning er aktiv") : "🌲 Test julepynt (Førehandsvising)"}
             </button>
+            )}
           </div>
           <div className="flex gap-8">
              <a 

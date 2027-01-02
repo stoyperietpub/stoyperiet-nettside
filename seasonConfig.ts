@@ -33,7 +33,9 @@ export interface SeasonConfig {
 }
 
 export const SEASON_SETTINGS: SeasonConfig = {
-  mode: 'auto',
+  // Jula 2026 er over: julepynten er slått av (2. jan 2027).
+  // Set tilbake til 'auto' før 1. desember for å få julepynten automatisk att.
+  mode: 'manual_off',
   christmasStartDate: '2026-12-01',
   christmasEndDate: '2027-01-03',
 };
